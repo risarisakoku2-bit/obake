@@ -1,0 +1,16 @@
+:root{
+  --bg:#06121a;
+  --panel: rgba(255,255,255,0.06);
+  --accent: #78ffd6;
+}
+html,body{height:100%;margin:0;background:var(--bg);font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Helvetica Neue', Arial;}
+#ui{position:fixed;left:12px;top:12px;color:#e8f6f2;background:var(--panel);padding:12px;border-radius:10px;backdrop-filter: blur(6px);max-width:320px}
+#ui h1{margin:0 0 6px 0;font-size:16px}
+#ui p{margin:4px 0 6px 0;font-size:13px;color:#d7f1ea}
+.hint{font-size:12px;opacity:0.85}
+.controls{margin-top:6px}
+button{background:transparent;border:1px solid rgba(255,255,255,0.12);color:#d7f1ea;padding:6px 10px;border-radius:6px;cursor:pointer}
+button:active{transform:translateY(1px)}
+
+/* canvas will fill the screen automatically */
+canvas{display:block}
